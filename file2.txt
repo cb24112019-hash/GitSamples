@@ -1,2 +1,7 @@
 creating for req002
 chetan
+hi how are you 
+resolving conflicts now 
+
+resolved conflicts
+
